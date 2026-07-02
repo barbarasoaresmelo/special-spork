@@ -8,7 +8,7 @@ botao.addEventListener('click', function() {
   // classList.toggle = "se não tem, coloca; se já tem, tira"
   document.body.classList.toggle('escuro');
 
-  // Muda o texto do botão dependendo do tema atual
+  // Muda o txto do botão dependendo do tema atual
   if (document.body.classList.contains('escuro')) {
     botao.textContent = '☀️ Modo claro';
   } else {
